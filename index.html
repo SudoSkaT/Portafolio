@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio De Brayan Casas - Ingeniero De Software"/>
+  <title>Brayan Casas | Software Engineer</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js" defer></script>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://unpkg.com/topojson-client@3"></script>
+</head>
+<body>
+<!-- ================= SALTAR ANIMACION ================= -->
+ <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+<!-- ================= ACNIMACIONES ================= -->
+ <div class="motion-control" role="region" aria-label="Preferencias de accesibilidad">
+   <button 
+    id="toggle-motion"
+    class="motion-btn"
+    aria-pressed="false" 
+    aria-label="Desactivar Animaciones"
+    title="Alternar Animaciones">
+    <i class="ph ph-play-pause" aria-hidden="true"></i>
+    <span class="motion-label">Desactivar Animaciones</span>
+  </button>
+</div>
+
+<!-- ================= PRELOADER ================= -->
+<div id="preloader" role="status" aria-label="Cargando Sitio" aria-label="polite">
+  <div class="loader-content">
+    <div id="plasma-loader" aria-hidden="true"></div>
+    <span id="loader-percent" aria-atomic="true">0%</span>
+    </div>
+</div>
+
+<canvas id="spatial-bg" aria-hidden="true"></canvas>
+
+<!-- ================= HEADER ================= -->
+<header class="header" role="banner">
+  <div class="logo" aria-label="Twisy - Inicio">
+    <span aria-hidden="true">twisy</span>
+  </div>
+
+  <button 
+    class="hamburger" 
+    id="hamburger" 
+    aria-label="Menu de navegacion"
+    aria-expanded="false"
+    aria-controls="nav">
+    <span aria-hidden="true"></span>
+    <span aria-hidden="true"></span>
+    <span></span>
+  </button>
+
+  <nav class="nav" id="nav" role="navigation" aria-label="Navegacion principal">
+    <a href="#Certificaciones">Certificaciones</a>
+    <a href="#Sobre-mi">Sobre Mi</a>
+  </nav>
+</header>
+
+<!-- ================= PRINCIPAL CONTENT ================= -->
+ <main id="main-content" role="main">
+
+
+<!-- ================= HERO ================= -->
+  
+  <section class="hero bento-grid" aria-label="Presentacion">
+    <div class="bento hero-text">
+      <h1 class="typing">Hola, Soy Brayan</h1>
+      <h2>Software · Backend · Automatizacion</h2>
+      <blockquote lang="en" cite=""> 
+        Every line of code I write is a step towards building a more efficient and connected digital world.
+      </blockquote>
+    </div>
+
+    <!--  -->
+
+    <div class="bento hero-portrait">
+      <div class="portrait-frame">
+        <img 
+          src="assets/img/IMG.jpg"
+          alt="Retrato de Brayan Casas, un joven con cabello corto y oscuro, vistiendo una camiseta negra, sonriendo ligeramente mientras mira a la cámara. El fondo es neutro, destacando su rostro y expresión amigable."
+          width="600"
+          height="800"
+          loading="eager"/>
+      </div>
+    </div>
+
+    <div class="bento hero-ascii" aria-label="Arte ASCII Decorativo" role="img">
+      <pre id="hero-ascii" class="ascii-art" aria-hidden="true">
+
+                  .88888888:.
+                88888888.88888.
+              .8888888888888888.
+              888888888888888888
+              88' _`88'_  `88888
+              88 88 88 88  88888
+              88_88_::_88_:88888
+              88:::,::,:::::8888
+              88`:::::::::'`8888
+              .88  `::::'    8:88.
+            8888            `8:888.
+          .8888'             `888888.
+          .8888:..  .::.  ...:'8888888:.
+        .8888.'     :'     `'::`88:88888
+        .8888        '         `.888:8888.
+      888:8         .           888:88888
+    .888:88        .:           888:88888:
+    8888888.       ::           88:888888
+    `.::.888.      ::          .88888888
+    .::::::.888.    ::         :::`8888'.:.
+  ::::::::::.888   '         .::::::::::::
+  ::::::::::::.8    '      .:8::::::::::::.
+  .::::::::::::::.        .:888:::::::::::::
+  :::::::::::::::88:.__..:88888:::::::::::'
+  `'.:::::::::::88888888888.88:::::::::'
+        `':::_:' -- '' -'-' `':_::::'`   
+      
+      </pre>
+    </div>
+
+    <div class="scroll-indicator" role="button" tabindex="0" aria-label="Deszplazamiento hacia abajo">
+      <span>Scroll</span>
+      <svg width="20" height="20" viewbox="0 0 20 20" aria-hidden="true" focusable="false">
+        <path d="M10 3L10 15M10 15L6 11M10 15L14 11" stroke="currentColor" stroke-width="2" fill="none"/>
+      </svg>
+    </div>
+  </section>
+  <!-- ================= SEPARADOR ================= -->
+  <div class="plasma-separator" aria-hidden="true">
+    <div class ="plasma-orb separator-orb">
+      <pre class="plasma-content" id="plasma-separator-1"></pre>
+    </div>
+  </div>
+
+  <!-- ================= IN SUMMARY ================= -->
+  <section class="summary bento-grid" aria-labelledby="summary-heading">
+    <div class="bento summary-text">
+      <h2 id="summary-heading">En Resumen</h2>
+
+      <p>
+        Estudiante de Ingeniería de Software & Desarrollador Backend. 
+        Especialista en automatización con visión en gestión de proyectos. 
+        Experiencia en resolución de problemas complejos mediante simulaciones de negocio. 
+        Enfocado en el aprendizaje de arquitecturas escalables y el crecimiento
+        profesional mutuo bajo esquemas de trabajo eficientes.    
+      </p>
+    </div>
+
+    <div class="bento summary-image">
+      <img 
+        src="assets/Escudo_UMB.png"
+        alt="Escudo de la Universidad Manuela Beltrán"
+        width="300"
+        height="300"
+        loading="lazy"/>
+    </div>
+
+    <div class="bento hero-globe" aria-label="Globo terráqueo interactivo" role="img">
+      <svg id="hero-globe"></svg>
+    </div>
+  </section>
+
+  <div class="plasma-separator" aria-hidden="true">
+    <div class="plasma-orb separator-orb">
+      <pre class = "plasma-content" id="plasma-separator-2"></pre>
+    </div>
+  </div>
+
+  <!-- ================= SELECTED WORK ================= -->
+  <section id="Certificaciones" class="selected-work bento-grid" aria-labelledby="certs-heading">
+    <h2 id="certs-heading" class="section-heading sr-only">Certificaciones</h2>
+
+    <article class="bento project-card">
+      <div class="project-header">
+        <h3>Introduction to packet Tracer by cisco</h3>
+        <span class="year" aria-label="Año: 2024–2025">2024–2025</span>
+      </div>
+      <p>Curso de  introduccion a Packet Tracer por Cisco Networking Academy.</p>
+      <div class="project-tags" aria-label="Etiquetas">
+        <span class="tag"> Redes </span>
+        <span class="tag"> Cisco</span>
+      </div>
+    </article>
+
+    <article class="bento project-card">
+      <div class="project-header">
+        <h3>English for IT by cisco </h3>
+        <span class="year" aria-label="Año: 2023">2023</span>
+      </div>
+      <p>Programa de certificacion en inglés para TI de Cisco Networking Academy.</p>
+      <div class="project-tags" aria-label="Etiquetas">
+        <span class="tag"> Comunicacion</span>
+        <span class="tag"> Idiomas</span>
+      </div>
+    </article>
+
+    <article class="bento project-card">
+      <div class="project-header">
+        <h3>Linux Unhatched Course</h3>
+        <span class="year" aria-label="Año: 2025">2025</span>
+      </div>
+      <p>Curso de Linux de Cisco en colaboracion con NDG.</p>
+      <div class="project-tags" aria-label="Etiquetas">
+        <span class="tag"> Linux </span>
+        <span class="tag"> Cisco </span>
+        <span class="tag"> NDG </span>
+      </div>
+    </article>
+
+    <article class="bento project-card">
+      <div class="project-header">
+        <h3>Python Essentials</h3>
+        <span class="year" aria-label="Año: 2023">2023</span>
+      </div>
+      <p>Curso de Python Essentials proporcionado por Cisco en colaboracion con OpenEDG.</p>
+      <div class="project-tags" aria-label="Etiquetas">
+        <span class="tag"> Cisco </span>
+        <span class="tag"> Python institute </span>
+        <span class="tag"> OpenEDG </span>
+      </div>
+    </article>
+
+    <article class="bento project-card">
+      <div class="project-header">
+        <h3>Scrurm Fundamentals Certified</h3>
+        <span class="year" aria-label="Año: 2024">2024</span>
+      </div>
+      <p>Certificacion de fundamentos de SCRUM Emitido por SCRUMstudy.</p>
+      <div class="project-tags" aria-label="Etiquetas">
+        <span class="tag">SCRUMstudy</span>
+      </div>
+    </article>
+
+  </section>
+
+  <!-- ================= UI DESIGN ================= -->
+  <!-- <section id="ui-design" class="ui-design bento-grid">
+
+    <div class="bento ui-card" data-modal="modal-1">Smart Home Dashboard</div>
+    <div class="bento ui-card" data-modal="modal-2">FinWiz App</div>
+    <div class="bento ui-card" data-modal="modal-3">Housing Website</div>
+    <div class="bento ui-card" data-modal="modal-4">Wikipedia Redesign</div>
+    <div class="bento ui-card" data-modal="modal-5">Portfolio Redesign</div>  
+    <div class="bento ui-card" data-modal="modal-6">AWO NGO</div>
+
+  </section> -->
+
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="about bento-grid" aria-labelledby="about-heading">
+
+    <div class="bento about-text">
+      <h2 id="about-heading">Sobre mi</h2>
+      <p>
+        Soy un profesional en camino enfocado en la Ingeniería de Software
+        y Arquitectura de Redes,con un trasfondo sólido en la gestión
+        de proyectos de alto nivel.
+      </p>
+      <p>
+        Mi carrera se define por la capacidad de visualizar estructuras
+        complejas y hacerlas realidad.
+        No solo escribo código o configuro redes; entiendo el ciclo de vida completo
+        de un proyecto, desde la planificación estructural hasta la
+        implementación técnica.
+      </p>
+      <p>Combino la metodología ágil (SCRUM) con fundamentos técnicos en Linux, 
+        Python y redes Cisco para construir sistemas que no solo funcionan, 
+        sino que son sostenibles, seguros y escalables. 
+        Mi objetivo es integrarme en equipos donde la excelencia técnica y 
+        la planificación estratégica sean inseparables
+      </p>
+    </div>
+    
+    <div class="bento skills">
+      <h3>Habilidades</h3>
+      <ul class="skills-list" role="list">
+
+        <li class="skill-item">
+          <span class="skill-icon" aria-hidden="true">
+            <i class="ph ph-terminal-window"></i>
+          </span>
+          <span class="skill-label">Backend</span>
+          <span class="sr-only">Desarrollo Backend</span>
+        </li>
+        
+        <li class="skill-item">
+          <span class="skill-icon" aria-hidden="true">
+            <i class="ph ph-magnifying-glass-plus"></i>
+          </span>
+          <span class="skill-label">Scraping</span>
+          <span class="sr-only">Web Scraping</span>
+        </li>
+
+        <li class="skill-item">
+          <span class="skill-icon" aria-hidden="true">
+            <i class="ph ph-graph"></i>
+          </span>
+          <span class="skill-label">Arquitectura</span>
+          <span class="sr-only">Diseño de arquitecturas de software</span>
+        </li>
+
+        <li class="skill-item">
+          <span class="skill-icon" aria-hidden="true">
+            <i class="ph ph-linux-logo"></i>
+          </span>
+          <span class="skill-label">Linux</span>
+          <span class="sr-only">Administración de sistemas Linux</span>
+        </li>          
+        
+        <li class="skill-item">
+          <span class="skill-icon" aria-hidden="true">
+            <i class="ph ph-network"></i>
+          </span>
+          <span class="skill-label">Cisco Networking</span>
+          <span class="sr-only">redes Cisco</span>        
+        </ul>
+
+    </div>
+
+
+    <div class="bento education">
+        <h3>Formacion</h3>
+        <ul role="list">
+          <li><span>Bachillerato</span></li>
+          <li><span> Manuela Beltran (Actual)</span></li>
+        </ul>
+    </div>
+
+      <div class="bento tools">
+        <h3>Herramientas & Tecnologias</h3>
+        <ul class="tech-stack" role="list" aria-label="Tecnologias Usadas">
+          <li><span>Python</span></li>
+          <li><span>Docker</span></li>
+          <li><span>Mysql</span></li>
+          <li><span>packet tracer</span></li>
+          <li><span>arduinos</span></li>
+        </ul>
+      </div>
+
+      <div class="bento interests">
+        <h3>intereses</h3>
+        <p>Python - AI - Linux - Infraestructura & redes - Comunicacion</p>
+      </div>
+
+      <div class="bento portfolio-preview">
+        <h3>Portafolio de arquitectura</h3>
+        <div
+          class="carousel-container"
+          role="region"
+          aria-label="Carrusel de proyectos de arquitectura"
+          aria-roledescription="Carrusel">
+
+          <div class="carousel-track" id="carousel-track" aria-live="polite" aria-atomic="true">
+            <img src="assets/img/DorkBatch.jpg" alt="Ejecucion Por lotes de DorkGen" width="800" height="400" loading="lazy">
+            <img src="assets/img/Dorkresults.jpg" alt="resultados de Busqueda de DorkGen" width="800" height="400" loading="lazy">
+            <img src="assets/img/Dorktui.jpg" alt="Interfaz TUI de DorkGen" width="800" height="400" loading="lazy">
+          </div>
+          <button class="carousel-btn prev" id="carousel-prev" aria-label="Anterior">&#8249;</button>
+          <button class="carousel-btn next" id="carousel-next" aria-label="Siguiente">&#8250;</button>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- ================= FOOTER ================= -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-content">
+    <address class="contact">
+      <a href="mailto:casasbrayan404@gmail.com" aria-label="Enviar Correo a Brayan Casas">casasbrayan404@gmail.com</a>
+    </address>
+    <nav class="socials" aria-label="Redes Sociales">
+      <a href="https://github.com/SudoSkaT/DorkGen" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio DorkGen">GitHub</a>
+    </nav>
+  </div>
+
+  <small class="credits">Desarrollado con HTML, CSS & JS; hecho Por <span lang="ja">ＳｋａＴ</span></small>
+</footer>
+
+
+  <!-- modal-2 … modal-6 (misma estructura) -->
+
+
+<script src="js/main.js"> </script>
+
+</body>
+</html>

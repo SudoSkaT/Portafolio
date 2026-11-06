@@ -26,7 +26,7 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> Software engineering · Bogotá, Colombia</p>
         <h1 id="hero-title">Construyo software<br>que <span>conecta sistemas.</span></h1>
-        <p class="hero-lede">Mi trabajo cruza arquitectura de software, Linux y automatización. Hoy llevo esa base hacia sistemas en Rust, procesamiento de audio y experiencias multiplataforma.</p>
+        <p class="hero-lede">Escribo código para entender cómo se conectan las cosas. TuneFold reúne mi amor por la terminal, la música y los sistemas: una idea que empezó como reproductor y se convirtió en un proyecto que atraviesa escritorio, Android y audio.</p>
         <div class="hero-actions"><a class="button button-primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↘</span></a><a class="text-link" href="https://github.com/SudoSkaT" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
       </div>
       <div class="hero-art" aria-hidden="true"><pre>
@@ -57,14 +57,14 @@
   `'.:::::::::::88888888888.88:::::::::'
         `':::_:' -- '' -'-' `':_::::'`
       </pre></div>
-      <p class="hero-foot"><span>Backend &amp; automation</span><span class="path-arrow" aria-hidden="true">→</span><span>Systems &amp; multimedia</span></p>
+      <p class="hero-foot"><span>código</span><span class="path-arrow" aria-hidden="true">&lt;3</span><span>música</span><span class="path-arrow" aria-hidden="true">→</span><span>sistemas</span></p>
     </section>
 
     <section class="section-wrap profile-section" id="perfil" aria-labelledby="profile-title">
       <div class="section-heading"><p class="eyebrow">01 / Perfil de ingeniería</p><h2 id="profile-title">De la infraestructura al sistema completo.</h2></div>
       <div class="profile-grid">
-        <article class="panel profile-copy"><p>Estudio Ingeniería de Software y me interesa cómo las decisiones de arquitectura se traducen en software que funciona de extremo a extremo. Mi recorrido reúne backend, automatización, Linux y redes; mis proyectos recientes exploran sistemas en Rust, concurrencia, audio y Android.</p><p>Esta progresión describe mi dirección técnica, no una cronología de experiencia. Tunefold es la evidencia más completa de lo que estoy construyendo ahora.</p></article>
-        <aside class="panel profile-note"><span class="note-mark" aria-hidden="true">{ }</span><p>Menos inventario de herramientas. Más contexto sobre el sistema, sus límites y las decisiones que lo hacen posible.</p></aside>
+        <article class="panel profile-copy"><p>Estudio Ingeniería de Software y me interesa construir cosas que pueda usar, escuchar y seguir mejorando. En TuneFold se encuentran mis obsesiones favoritas: la claridad de una terminal, la lógica detrás de cada capa y la emoción de que una canción empiece a sonar.</p><p>No es solo una demostración técnica: es un proyecto personal que crece conmigo. Estas escenas muestran el recorrido tal como lo vivo entre escritorio y Android.</p></article>
+        <aside class="panel profile-note"><span class="note-mark" aria-hidden="true">&lt;3</span><p>Un proyecto de sistemas también puede tener ritmo, color y una historia propia.</p></aside>
       </div>
     </section>
 
@@ -85,9 +85,21 @@
           <div><h4>Decisiones de ingeniería</h4><p>Capas separadas para dominio, providers, media y playback; Tokio para tareas asíncronas; SQLite para datos locales; análisis PCM en un hilo dedicado. El diseño busca que el trabajo de análisis no bloquee la reproducción.</p></div>
         </div>
         <div class="engineering-list" aria-label="Prácticas verificables en el repositorio"><span>Feature flags</span><span>Pruebas Rust</span><span>CI: fmt · Clippy · test</span><span>Políticas de privacidad y licencias</span><span>Releases versionadas</span></div>
+        <section class="exhibit panel" id="tunefold-exhibit" aria-labelledby="exhibit-title">
+          <div class="exhibit-heading"><div><p class="eyebrow">EXHIBITION / 001 — una app, dos escenarios</p><h4 id="exhibit-title">TuneFold en movimiento</h4></div><span class="exhibit-counter" id="exhibit-counter" aria-live="polite">01 / 04</span></div>
+          <p class="exhibit-lede">Un recorrido visual por la experiencia que estoy construyendo. Elige un escenario y avanza como si hojearas un cuaderno de laboratorio.</p>
+          <div class="exhibit-tabs" role="tablist" aria-label="Escenario de TuneFold"><button type="button" role="tab" id="tab-desktop" aria-selected="true" aria-controls="exhibit-scene" data-platform="desktop">Escritorio <span>4 escenas</span></button><button type="button" role="tab" id="tab-android" aria-selected="false" aria-controls="exhibit-scene" data-platform="android" tabindex="-1">Android <span>10 escenas</span></button></div>
+          <div class="exhibit-layout"><figure class="exhibit-screen" id="exhibit-scene" role="tabpanel" aria-labelledby="tab-desktop"><div class="screen-bar"><span><i></i><i></i><i></i></span><code id="scene-path">~/tunefold/desktop</code><span class="screen-live">● FRAME</span></div><img id="scene-image" src="assets/img/introTF.png" alt="TuneFold abierto en su interfaz de terminal de escritorio"><figcaption><span id="scene-index">FRAME 01</span><span>captura del proyecto · TuneFold</span></figcaption></figure>
+            <aside class="scene-story"><p class="eyebrow" id="scene-kicker">DESKTOP / BOOT</p><h5 id="scene-title">La sesión comienza</h5><p id="scene-description">La interfaz TUI presenta el espacio de escucha y deja a la vista que la terminal también puede ser un lugar habitable.</p><div class="ascii-pulse" aria-hidden="true"><pre id="ascii-wave">  .-~~-.     .-~~-.
+ /      \___/      \
+|  ♪  ♪   .   ♪  ♪  |
+ \       / \       /
+  '-.__-'   '-.__-'</pre><span>renderizando experiencia...</span></div><div class="scene-controls"><button type="button" id="scene-prev" aria-label="Escena anterior">← Anterior</button><div class="scene-dots" id="scene-dots" aria-label="Escenas"></div><button type="button" id="scene-next">Siguiente →</button></div></aside></div>
+          <p class="exhibit-foot"><span>ASCII / movimiento</span><span>cada frame es una decisión de producto y de ingeniería</span><span class="cursor-block" aria-hidden="true">█</span></p>
+        </section>
         <div class="android-block">
           <div class="android-route"><span>ANDROID</span><b aria-hidden="true">↓</b><span>JNI BRIDGE</span><b aria-hidden="true">↓</b><span>RUST CORE</span><b aria-hidden="true">↓</b><span>PLAYBACK / ANALYSIS</span></div>
-          <div><p class="eyebrow">Integración Android</p><p>El runtime conecta Java/JNI con una biblioteca Rust `cdylib`, un servicio de reproducción en primer plano, `AudioTrack` y análisis PCM. Gradle compila para <code>arm64-v8a</code> y <code>x86_64</code>.</p><p class="status-caption"><strong>Implementado:</strong> integración de reproducción y controles JNI en un runtime de prueba. <strong>Experimental:</strong> la aplicación Android completa; no hay interfaz de biblioteca ni flujo de descarga offline de usuario.</p></div>
+          <div><p class="eyebrow">Un mismo proyecto, otro contexto</p><p>Las capturas documentan una interfaz móvil con búsqueda, biblioteca, descargas y ajustes, además de escenas de reproducción. Complementa el runtime Android que conecta Java/JNI con una biblioteca Rust <code>cdylib</code>, un servicio de reproducción y análisis PCM.</p><p class="status-caption"><strong>Nota de exposición:</strong> las imágenes muestran estados de la app y recorrido de uso; el estado de cada integración técnica se describe por separado en el repositorio.</p></div>
         </div>
         <div class="project-footer"><p><strong>Stack comprobable</strong><br>Rust · Tokio · Ratatui · SQLite/SQLx · Symphonia · rustfft · JNI · Java · Gradle</p><div class="project-links"><a class="button button-primary" href="https://github.com/SudoSkaT/Tunefold" target="_blank" rel="noopener noreferrer">Ver Tunefold en GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/SudoSkaT/Tunefold/tree/main/android" target="_blank" rel="noopener noreferrer">Runtime Android <span aria-hidden="true">↗</span></a></div></div>
         <p class="project-caveat">YouTube está detrás de una feature opcional y excluida del binario oficial. Tunefold documenta las comunicaciones externas y mantiene biblioteca e historial localmente.</p>
